@@ -39,6 +39,8 @@ wifi:
     - ssid: !secret wifi_ssid
       password: !secret wifi_password
       bssid: D8:77:8B:98:10:0B
+    - ssid: !secret wifi_ssid_rlight
+      password: !secret wifi_password
   # Desliga power save para reduzir latência e perda de pacotes TCP
   power_save_mode: none
   fast_connect: true
